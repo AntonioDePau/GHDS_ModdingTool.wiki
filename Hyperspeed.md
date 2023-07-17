@@ -21,6 +21,16 @@ Usually the official (GH OT Battle mode) hyperspeed's value is half that of the 
 </pre>
 
 
+## Band Hero (EU)
+<pre>
+0202DE70 E3A02001
+0202DE74 E59F0034
+0202DE78 E7900102
+0202DE7C E3A01E<strong><u>57</u></strong>
+0202DE80 E1A00600
+</pre>
+
+
 ## On Tour: Decades (US)
 <pre>
 020304D4 E3A02001
