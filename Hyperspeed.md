@@ -94,7 +94,7 @@ Usually the official (GH OT Battle mode) hyperspeed's value is half that of the 
 </pre>
 
 
-### On Tour: Decades (US)
+### On Tour: Decades (UK)
 <pre>
 0203049C E3A02001
 020304A0 E59F0030
