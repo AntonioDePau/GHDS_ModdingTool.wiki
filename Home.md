@@ -1,4 +1,4 @@
 Welcome to the GHDS_ModdingTool wiki!
 
-List of documentation:
-1. Hyperspeed: 
+AR Codes
+1. [Hyperspeed](https://github.com/AntonioDePau/GHDS_ModdingTool/wiki/Hyperspeed)
