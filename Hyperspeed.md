@@ -113,3 +113,13 @@ Usually the official (GH OT Battle mode) hyperspeed's value is half that of the 
 02031D90 E3A01E<strong><u>35</u></strong>
 02031D94 E1A00600
 </pre>
+
+
+### On Tour (EU)
+<pre>
+02031DE0 E3A02003
+02031DE4 E59F0030
+02031DE8 E7900102
+02031DEC E3A01E<strong><u>35</u></strong>
+02031DF0 E1A00600
+</pre>
